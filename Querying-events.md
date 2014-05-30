@@ -3,15 +3,30 @@ The _query_ analytics is used to filter and search for events. The request suppo
 
 ## Request
     {
-        "opcode": "query",          //This is a query operation
-        "table": "test-app",        //Your table/app name
-        "filters" : []              //Array of filters, send null or empty array if required
-        "sort": {                   //Result sorting
-            "field": "_timestamp",  //You can put other field name if required.
-            "order": "asc"          //asc: acesnding, desc: descending
+        "opcode": "query",          //This is a query operation (not-null)
+        "table": "test-app",        //Your table/app name (not-null)
+        "filters" : []              //Array of filters (default: no filters)
+        "sort": {                   //Result sorting (default: {_timestamp, desc})
+            "field": "_timestamp",  //You can put other field name if required. (default: _timestamp)
+            "order": "asc"          //asc: ascending, desc: descending (default: desc)
         },
-        "from": 0,                  //Start record number
-        "limit": 10                 //Number of records to get
+        "from": 0,                  //Start record number (default: 0)
+        "limit": 10                 //Number of records to get (default: 10)
+    }
+
+##Request (With Filter)
+The following will get the first ten events with field "os" not being equal to "ios", sort it in latest first (descending) order on time at which it came into the system (_timestamp field).
+
+    {
+        "opcode": "query",
+        "table": "test-app",
+        "filters": [
+            {
+                "operator": "not_equals",
+                "field": "os",
+                "value": "ios"
+            }
+        ]
     }
 
 ## Response
