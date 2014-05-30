@@ -1,4 +1,3 @@
-# QUERY
 The _query_ analytics is used to filter and search for events. The request supports pagination.
 
 ## Request
