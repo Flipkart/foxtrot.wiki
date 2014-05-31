@@ -31,7 +31,7 @@ The following example shows a group by query that shows distribution of all app 
             },
             "ios": {
                 "6": 12281,
-                "2": 23383773637
+                "7": 23383773637
             }
         }
     }
