@@ -1,4 +1,4 @@
-Event _trend_ provides a breakdown of event histograms by type. For example, the following provides a breakdown of all event types that have come over the last one day, broken up by 1hr period.
+Event _trend_ provides a breakdown of event histograms by type. For example, the following provides a breakdown of a couple of event types that have come over the last one day, broken up by 1hr period.
 
 **Note:** Periods where there are zero events do not appear in the results
 #Request
