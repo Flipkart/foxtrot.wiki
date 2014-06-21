@@ -35,3 +35,5 @@ The following example shows a group by query that shows distribution of all app 
             }
         }
     }
+
+For complete list of applicable filters, refer [Filters](Filters).
