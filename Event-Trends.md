@@ -64,3 +64,4 @@ Event _trend_ provides a breakdown of event histograms by type. For example, the
         }
     }
 
+For complete list of applicable filters, refer [Filters](Filters).
