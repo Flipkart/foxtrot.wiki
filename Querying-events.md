@@ -56,3 +56,5 @@ The following will get the first ten events with field "os" not being equal to "
             }
         ]
     }
+
+For complete list of filters, refer [Filters](Filters).
