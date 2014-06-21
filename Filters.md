@@ -1,3 +1,3 @@
 Following filters are currently provided.
 
-* ###Between Filter
+* **Between** This filter is applicable for numeric data types.
