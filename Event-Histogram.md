@@ -38,3 +38,5 @@ The _histogram_ operation gives event histogram over a given date range. Default
             }
         ]
     }
+
+For complete list of applicable filters, refer [Filters](Filters).
