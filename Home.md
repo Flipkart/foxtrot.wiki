@@ -1,3 +1,3 @@
 * [Introduction](Introduction)
 * [APIs](APIs)
-* [FQL] (FQL)
+* [Foxtrot Query Language] (Foxtrot Query Language)
