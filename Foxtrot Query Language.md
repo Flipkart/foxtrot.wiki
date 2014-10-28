@@ -1,5 +1,3 @@
-# Foxtrot Query Language
-
 FQL is a subset of SQL for querying events and running supported agrregations on foxtrot.
 FQL takes advantages of the dynamic Hazelcast based caching and other optimizations in ES and HBase, but provides a dead simple and familiar interface to talk with foxtrot.
  
