@@ -52,6 +52,14 @@ Example:
     
         select eventType from mobile-app order by _timestamp limit 20
         
+### Selecting timerange for query
+Time can be easily selected by using the _last()_ function in the where clause. The variants are:
+
+  * last(duration) : Sets a window that starts with (current time - duration) to current time
+  * last(duration, currentTime) : Sets a window that starts with (currentTime - duration) to currentTime
+
+        select header.configName from europa where last('1m')
+
 ### Operators supported in where clause
 The following operators are supported:
 
@@ -139,4 +147,3 @@ Example:
   
         
     
-
