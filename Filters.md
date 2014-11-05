@@ -72,3 +72,11 @@ Following filters are currently provided.
         "operator" : "contains",
         "value" : <substring to look for>
     }
+
+**Last** : This filter is applicable for date datatype. Filter structure -
+
+    {
+        "operator" : "last",
+        "duration" : <duration>, //"1h", "1 hour", "2 hours" etc [allowed: "ns|nanosecond(s)| us|microsecond(s)|ms|millisecond(s)|s|second(s)|m|minute(s)|h|hour(s)|d|day(s)"
+        "currentTime" : <long timestamp> //Optional: takes current time
+    }
