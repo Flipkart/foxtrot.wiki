@@ -7,7 +7,7 @@ Event _trend_ provides a breakdown of event histograms by type. For example, the
         "table" : "test-app",           //Your app/table name (not-null)
         "filters" : [],                 //Filter set (default: no filter)
         "field" : "header.eventType",   //Field to classify and bucketize(not-null)
-        "period" : "hours",             //Size of bucket ["days", "hrs", "mins"] (default: days)
+        "period" : "hours",             //Size of bucket ["days", "hours", "minutes", "seconds"] (default: days)
         "values" : [                    //List of values to consider in "field". (default: all values)
             "APP_LOAD",
             "APP_CRASH" ]
