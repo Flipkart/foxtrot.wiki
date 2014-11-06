@@ -1,9 +1,18 @@
 Event count provides number of events in a given duration with applied conditions.
 
-> Reference
+## Request
 ***
 
-
-In the following:
-
-[item] refers to optional section.
+    {
+        "opcode": "count",        //This is count operation (not-null)
+        "table": "test-app",       //Your app/tablename (not-null)
+        "filters": [                       //Arrayoffilters(default: nofilters)
+           {
+               "field": "battery",
+               "operator": "greater_than",
+               "value": 48
+           }
+        ],
+        "field": "os_version",   //Count will be calculated for those docs where this particular field is not-null (Optional - leave this field null to get count of all docs)
+       "distinct": false
+    }
