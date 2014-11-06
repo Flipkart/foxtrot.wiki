@@ -91,12 +91,19 @@ Example:
 ## Count events
 
   * Count all events in a table
+
       select count(*) from table [ where <clause>]
+
   * Count all events where particular field is present
+
       select count(field_name) from table where [ where <clause>]
+
   * Count event of last 1 day
+
       select count(*) from table where last('1d') and [ where <clause>]
+
   * Count number of distinct values of a column
+
       select count(distinct field_name) from table [ where <clause>]
 
 
