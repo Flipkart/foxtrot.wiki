@@ -4,9 +4,9 @@ Event count provides number of events in a given duration with applied condition
 ***
 
     {
-        "opcode": "count",        //This is count operation (not-null)
+        "opcode": "count",         //This is count operation (not-null)
         "table": "test-app",       //Your app/tablename (not-null)
-        "filters": [                       //Arrayoffilters(default: nofilters)
+        "filters": [               //Array of filters (default: no filters)
            {
                "field": "battery",
                "operator": "greater_than",
