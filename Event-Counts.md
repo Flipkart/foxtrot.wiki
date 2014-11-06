@@ -1,7 +1,6 @@
 Event count provides number of events in a given duration with applied conditions.
 
 ## Request
-***
 
     {
         "opcode": "count",         //This is count operation (not-null)
