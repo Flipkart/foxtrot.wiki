@@ -49,11 +49,19 @@ The following gives pointers on how to run and work with foxtrot. We assume that
 
 **Note** This takes a long time to build due to large number of test-cases. To skip tests (not-recommended) add the "-DskipTests" flag to the above command.
 
-- Edit configuration file to fit your needs. We assume you have created a config called production.yml in config/ directory.
+- Edit configuration file to fit your needs. We assume you have created a config called local.yml in config/ directory.
+
+- Create the _table-meta_ index
+
+    `curl -XPUT 'http://localhost:9200/table-meta'`
+
+- Put proper mapping, so that ES does not store any data and timestamps are properly detected
+
+    `scripts/local_es_setup.sh localhost`
 
 - Start the service
 
-    java -Dfile.encoding=utf-8 foxtrot-server/target/foxtrot-server-0.1.jar server config/production.yml
+    `java -Dfile.encoding=utf-8 -jar foxtrot-server/target/foxtrot-server-0.1.jar server config/production.yml`
 
 - To push events use the even ingestion APIs. See the [Event Ingestion](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Ingestion) page for API details.
 
