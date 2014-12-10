@@ -63,6 +63,14 @@ The following gives pointers on how to run and work with foxtrot. We assume that
 
     `java -Dfile.encoding=utf-8 -jar foxtrot-server/target/foxtrot-server-0.1.jar server config/production.yml`
 
+- Create a table
+
+    `curl -H 'Content-type: application/json' -XPOST http://localhost:18000/foxtrot/v1/tables -d '
+{
+    "name" : "testapp",
+    "ttl" : 7
+}'`
+
 - To push events use the even ingestion APIs. See the [Event Ingestion](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Ingestion) page for API details.
 
 - See [Using the data in Foxtrot](https://github.com/flipkart-incubator/foxtrot/wiki/Using-the-data-in-Foxtrot) to understand how to access your data.
