@@ -65,11 +65,7 @@ The following gives pointers on how to run and work with foxtrot. We assume that
 
 - Create a table
 
-    `curl -H 'Content-type: application/json' -XPOST http://localhost:18000/foxtrot/v1/tables -d '
-{
-    "name" : "testapp",
-    "ttl" : 7
-}'`
+    `curl -H 'Content-type: application/json' -XPOST http://localhost:18000/foxtrot/v1/tables -d '{ "name" : "testapp",  "ttl" : 7 }'`
 
 - To push events use the even ingestion APIs. See the [Event Ingestion](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Ingestion) page for API details.
 
