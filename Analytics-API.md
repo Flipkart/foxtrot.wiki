@@ -4,6 +4,7 @@ The analytics API is the one stop shop for running all kinds of analytics on the
 * [Event aggregations](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Aggregation)
 * [Event histogram](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Histogram)
 * [Event trends](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Trends)
+* [Event stats](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Stats)
 * [Event statstrends](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Stats-Trends)
 * [Event count](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Counts)
 
