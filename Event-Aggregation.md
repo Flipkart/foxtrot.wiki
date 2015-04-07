@@ -1,15 +1,21 @@
-The _group_ operation is mean to derive multi-level group-by aggregation on events. This is assuming your events have proper fields that lend themselves to the aggregation operation. This operation also accepts filters to narrow down the search query.
+The _group_ operation is meant to derive multi-level aggregation on events. This is assuming your events have proper fields that lend themselves to the aggregation operation. This operation also accepts filters to narrow down search scope.
 
+#### Parameters
+* **opcode** - group (not_null) - Operation code for this analytics
+* **table**  - table_name (not-null) - Table on which analytics will be run
+* **filters** - Array of [[filters|Filters]] (Optional) (default - no filters)
+* **nesting** - Array of fields - Each field defines one level in grouping
+ 
 The following example shows a group by query that shows distribution of all app load events across OS types and version breakup therein.
 
-##Request
+#### Sample Request
 
     {
-        "opcode": "group",    //This is group operation (not-null)
-        "table": "test-app",  //Your app name
-        "filters": [         //Array of filters (default: no filters)
+        "opcode": "group",
+        "table": "test",
+        "filters": [         
             {
-               "field" : "header.eventType",
+               "field" : "event",
                "operator" : "equals",
                "value" : "APP_LOAD"
             }
@@ -20,7 +26,7 @@ The following example shows a group by query that shows distribution of all app 
         ]
     }
 
-##Response
+#### Sample Response
     {
         "opcode": "group",
         "result": {
@@ -35,5 +41,3 @@ The following example shows a group by query that shows distribution of all app 
             }
         }
     }
-
-For complete list of applicable filters, refer [Filters](Filters).
