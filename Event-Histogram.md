@@ -3,8 +3,8 @@ The _histogram_ operation gives event histogram over a given date range. Default
 **Note** Periods where there are zero events do not appear in the results
 
 #### Parameters
-* **opcode** - histogram (not_null) - Operation code for this analytics
-* **table**  - table_name (not-null) - Table on which analytics will be run
+* **opcode** - histogram (Required) - Operation code for this analytics
+* **table**  - table_name (Required) - Table on which analytics will be run
 * **filters** - Array of [[filters|Filters]] (Optional) (default - no filters)
 * **field** - Date field on which histogram will be calculated (Optional) (default - timestamp)
 * **period** - Bucketing period of response (Optional) (default - minutes) (***Allowed values*** - seconds, minutes, hours, days)
