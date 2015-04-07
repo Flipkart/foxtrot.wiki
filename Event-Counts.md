@@ -1,8 +1,8 @@
 Event count provides number of events in a given duration with applied conditions.
 
 #### Parameters
-* **opcode** - count (not_null)
-* **table**  - table_name (not-null)
+* **opcode** - count (not_null) - This is the operation code for this analytics
+* **table**  - table_name (not-null) - Table name on which analytics will be run
 * **filters** - Array of [[filters|Filters]] (Optional - defaults to no filters)
 * **field** - <field_name> (Optional - If present, count will be calculated for those docs where this particular field is not null)
 * **distinct** - true/false (Optional - Works if {field} parameter is present. If set to true, then result will be count of distinct values of that particular field)
