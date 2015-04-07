@@ -7,7 +7,7 @@ The _histogram_ operation gives event histogram over a given date range. Default
 * **table**  - table_name (not-null) - Table on which analytics will be run
 * **filters** - Array of [[filters|Filters]] (Optional) (default - no filters)
 * **field** - Date field on which histogram will be calculated (Optional) (default - timestamp)
-* **period** - Bucketing period of response (Optional) (default - minutes) (**Allowed values** - seconds, minutes, hours, days)
+* **period** - Bucketing period of response (Optional) (default - minutes) (***Allowed values*** - seconds, minutes, hours, days)
 
 ##Request
 ```json
