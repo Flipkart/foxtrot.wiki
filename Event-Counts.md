@@ -1,15 +1,11 @@
 Event count provides number of events in a given duration with applied conditions.
 
 #### Parameters
-**opcode** - count (not-null)
-
-**table**  - table_name (not-null)
-
-**filters** - Array of [[filters|Filters]] (Optional - defaults to no filters)
-
-**field** - <field_name> (Optional - If present count will be calculated for those docs where this particular field is not null
-
-**distinct** - true/false (Optional - Works if <field> parameter is present. If set to true, then result will be count of distinct values of that particular field
+* **opcode** - count (not_null)
+* **table**  - table_name (not-null)
+* **filters** - Array of [[filters|Filters]] (Optional - defaults to no filters)
+* **field** - <field_name> (Optional - If present, count will be calculated for those docs where this particular field is not null)
+* **distinct** - true/false (Optional - Works if {field} parameter is present. If set to true, then result will be count of distinct values of that particular field)
 
 #### Sample Request
 ```json
