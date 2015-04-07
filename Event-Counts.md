@@ -1,24 +1,38 @@
 Event count provides number of events in a given duration with applied conditions.
 
-## Request
-    {
-        "opcode": "count",         // This is count operation (not-null)
-        "table": "test-app",       // Your app/tablename (not-null)
-        "filters": [               // Array of filters (default: no filters)
-           {
-               "field": "battery",
-               "operator": "greater_than",
-               "value": 48
-           }
-        ],
-        "field": "os_version",   // Count will be calculated for those docs where this particular field is not-null (Optional - leave this field null to get count of all docs)
-       "distinct": false
-    }
+#### Parameters
+**opcode** - count (not-null)
 
-If field is set and distinct is true, then result will be count of distinct values of that particular field.
+**table**  - table_name (not-null)
 
-## Response
-    {
-       "opcode": "count",
-       "count": 12
-    }
+**filters** - Array of [[filters|Filters]] (Optional - defaults to no filters)
+
+**field** - <field_name> (Optional - If present count will be calculated for those docs where this particular field is not null
+
+**distinct** - true/false (Optional - Works if <field> parameter is present. If set to true, then result will be count of distinct values of that particular field
+
+#### Sample Request
+```json
+{
+    "opcode": "count",
+    "table": "test",
+    "filters": [
+        {
+            "field": "battery",
+            "operator": "greater_than",
+            "value": 48
+        }
+    ],
+    "field": "os_version",
+    "distinct": false
+}
+```
+
+#### Sample Response 
+```json
+{
+    "opcode": "count",
+    "count": 12
+}
+```
+
