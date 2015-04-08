@@ -15,4 +15,4 @@
         * [Count](Event-Counts)
     * [Management API's] (Management-APIs)
     * [Event Fetch API's] (Event-Get-APIs)
-* [foxtrot query language](Foxtrot-Query-Language)
+* [Foxtrot Query Language](Foxtrot-Query-Language)
