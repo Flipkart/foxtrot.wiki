@@ -13,3 +13,4 @@
         * [Count](Event-Counts)
     * [Management API's] (Management-APIs)
     * [Event Fetch API's] (Event-Get-APIs)
+* [Foxtrot Query Language](Foxtrot-Query-Language)
