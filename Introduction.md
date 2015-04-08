@@ -30,5 +30,3 @@ A document is the basic construct to represent an event in foxtrot. Every docume
     }
 }
 ```    
-
-For getting started, refer [link](Getting-Started)
