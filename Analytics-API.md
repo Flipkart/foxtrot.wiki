@@ -1,12 +1,12 @@
-The analytics API is the one stop shop for running all kinds of analytics on the data present in foxtrot. Currently supported analytics are:
+The analytics API is the one stop shop for running all kinds of analytics on the data present in foxtrot. Currently supported analytic functions are:
 
-* [Event query](https://github.com/flipkart-incubator/foxtrot/wiki/Querying-events)
-* [Event aggregations](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Aggregation)
-* [Event histogram](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Histogram)
-* [Event trends](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Trends)
-* [Event stats](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Stats)
-* [Event statstrends](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Stats-Trends)
-* [Event count](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Counts)
+* [Query](Querying-events)
+* [Aggregations](Event-Aggregation)
+* [Histogram](Event-Histogram)
+* [Data Trends](Event-Trends)
+* [Numerical stats](Event-Stats)
+* [Trends over stats](Event-Stats-Trends)
+* [Count](Event-Counts)
 
 All of these are run using the same endpoint. The system introspects the **opcode** field in the request body to determine which operation to run. This has been chosen so that it's easier to quickly expose more and more analytics functions to the end-user without having the need to change the API contract.
 
