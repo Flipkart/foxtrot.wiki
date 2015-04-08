@@ -18,4 +18,4 @@ All of these are run using the same endpoint. The system introspects the **opcod
 
 **Returns:** HTTP 200/OK if the analytics ran successfully. HTTP 400/Bad request in-case a request constraint has not been met. HTTP 500/Server Error otherwise.
 
-Check the pages linked above for request/response formats of individual analytics functions.
+Check the pages linked above for request/response formats of individual analytic functions.
