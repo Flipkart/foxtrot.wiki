@@ -15,7 +15,7 @@ There are two basic ways of using it:
 ## Reference
 In the following:
 
-  * <item> refers to user input.
+  * \<item\> refers to user input.
   * \[item\] refers to optional section.
 
 ### Show tables
@@ -52,13 +52,13 @@ Example:
     
         select eventType from mobile-app order by _timestamp limit 20
         
-### Selecting timerange for query
+### Selecting time range for query
 Time can be easily selected by using the _last()_ function in the where clause. The variants are:
 
   * last(duration) : Sets a window that starts with (current time - duration) to current time
   * last(duration, currentTime) : Sets a window that starts with (currentTime - duration) to currentTime
 
-        select header.configName from europa where last('1m')
+        select eventType from test where last('1m')
 
 ### Operators supported in where clause
 The following operators are supported:
@@ -70,24 +70,26 @@ The following operators are supported:
   * and operator for combining clauses (NOTE: or is not supported)
   
 ### Temporal fields
-Foxtrot operates on timestamps which are long numbers. To mark a field as a temporal field to set caching proparly, use temporal(\<fieldname\>) in where clause.
+Foxtrot operates on timestamps which are long numbers. To mark a field as a temporal field to set caching properly, use temporal(\<fieldname\>) in where clause.
 
-Examples:
+**Examples**:
 
   * Select oldest 100 eventType and account ID for first 20 app open and close events for 6th October 8:00 AM IST to 2:00PM,
-
-        select eventType, accountId from mobile-app where eventType in ('APP_LOAD', 'APP_CLOSE') and temporal(_timestamp) between 1412562600000 and 1412584200000 order by _timestamp limit 100
+```sql
+select eventType, accountId from mobile-app where eventType in ('APP_LOAD', 'APP_CLOSE') and temporal(_timestamp) between 1412562600000 and 1412584200000 order by _timestamp limit 100
+```       
 
 ## Group events by type
-
-    select * from <table> [where <clauses>] group by <field-list>
+```sql
+select * from <table> [where <clauses>] group by <field-list>
+```
     
-Example:
+**Example**:
 
   * Group app loads by OS and version for app open and close events for 6th October 8:00 AM IST to 2:00PM:
-        
-        select * from mobile-app  where eventType in ('APP_LOAD', 'APP_CLOSE') and temporal(_timestamp) between 1412562600000 and 1412584200000 group by os, osVersion
-        
+```sql
+select * from mobile-app  where eventType in ('APP_LOAD', 'APP_CLOSE') and temporal(_timestamp) between 1412562600000 and 1412584200000 group by os, osVersion
+```        
 ## Count events
 
   * Count all events in a table:
