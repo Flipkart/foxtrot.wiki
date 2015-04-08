@@ -1,5 +1,5 @@
 ### Table of Contents
-* [foxtrot wiki home](https://github.com/flipkart-incubator/foxtrot/wiki)
+* [Introduction](https://github.com/flipkart-incubator/foxtrot/wiki)
 * [Architecture] (Architecture)
 * [Getting started](Getting-Started)
 * [Using data in foxtrot](Using-the-data-in-Foxtrot)
