@@ -11,7 +11,8 @@ We assume that you have working HBase and elasticsearch clusters.
 
 **Note:** This takes a long time to build due to large number of test-cases. To skip tests (not-recommended) add the "-DskipTests" flag to the above command.
 
-- Edit configuration file to fit your needs. We assume you have created a config called local.yml in config/ directory.
+- Configuration file is present in _config_ directory. Edit it to fit your needs. Refer [link](../../blob/master/config/local.yml) for sample configuration.
+
 
 - Create the _table-meta_ index
 ```shell
