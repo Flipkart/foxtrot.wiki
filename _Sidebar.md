@@ -1,0 +1,15 @@
+### Table of Contents
+* [Foxtrot Wiki Home](https://github.com/flipkart-incubator/foxtrot/wiki)
+* [Getting started](Getting-Started)
+* [[APIs]]
+    * [Ingestion API's](Event-Ingestion)
+    * [Analytics API's](Analytics-API)
+        * [Query](Querying-events)
+        * [Aggregations](Event-Aggregation)
+        * [Histogram](Event-Histogram)
+        * [Data Trends](Event-Trends)
+        * [Numerical stats](Event-Stats)
+        * [Trends over stats](Event-Stats-Trends)
+        * [Count](Event-Counts)
+    * [Management API's] (Management-APIs)
+    * [Event Fetch API's] (Event-Get-APIs)
