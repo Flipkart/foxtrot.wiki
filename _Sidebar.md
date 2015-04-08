@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Foxtrot Wiki Home](https://github.com/flipkart-incubator/foxtrot/wiki)
 * [Getting started](Getting-Started)
+* [Architecture] (Architecture)
 * [[APIs]]
     * [Ingestion API's](Event-Ingestion)
     * [Analytics API's](Analytics-API)
