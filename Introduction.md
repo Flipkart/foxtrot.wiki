@@ -57,7 +57,7 @@ The following gives pointers on how to run and work with foxtrot. We assume that
 
 - Start the service
 ```shell
-    java -Dfile.encoding=utf-8 -jar foxtrot-server/target/foxtrot-server-0.1.jar server config/production.yml
+    java -Dfile.encoding=utf-8 -jar foxtrot-server/target/foxtrot-server-0.1.jar server config/local.yml
 ```
 - Create a table
 ```shell
