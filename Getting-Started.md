@@ -14,24 +14,21 @@ We assume that you have working HBase and elasticsearch clusters.
 - Configuration file is present in _config_ directory. Edit it to fit your needs. Refer [link](../../blob/master/config/local.yml) for sample configuration.
 
 
-- Create the _table-meta_ index
+- Initialize the meta tables and the mapping templates in elasticsearch and create common table in hbase
 ```shell
-    curl -XPUT 'http://localhost:9200/table-meta'
-```
-- Put proper mapping, so that ES does not store any data and timestamps are properly detected
-```shell
-    scripts/local_es_setup.sh localhost
+    java -Dfile.encoding=utf-8 -jar foxtrot-server/target/foxtrot-server-0.1.jar initialize config/local.yml
 ```
 
 - Start the service
 ```shell
     java -Dfile.encoding=utf-8 -jar foxtrot-server/target/foxtrot-server-0.1.jar server config/local.yml
 ```
+
 - Create a table
 ```shell
     curl -H 'Content-type: application/json' -XPOST http://localhost:18000/foxtrot/v1/tables -d '{ "name" : "testapp",  "ttl" : 7 }'
 ```
 
-- To push events, use the event ingestion APIs. See the [Event Ingestion](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Ingestion) page for API details.
+- To push events, use the event ingestion APIs. See the [Event Ingestion](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Ingestion) page for API details. You can also use the java based client to push data.
 
 - See [Using the data in Foxtrot](https://github.com/flipkart-incubator/foxtrot/wiki/Using-the-data-in-Foxtrot) to understand how to access your data.
