@@ -29,6 +29,6 @@ We assume that you have working HBase and elasticsearch clusters.
     curl -H 'Content-type: application/json' -XPOST http://localhost:18000/foxtrot/v1/tables -d '{ "name" : "testapp",  "ttl" : 7 }'
 ```
 
-- To push events, use the event ingestion APIs. See the [Event Ingestion](https://github.com/flipkart-incubator/foxtrot/wiki/Event-Ingestion) page for API details. You can also use the java based client to push data.
+- To push events, use the event ingestion APIs. See the [Event Ingestion](Event-Ingestion) page for API details. You can also use the java based client to push data.
 
-- See [Using the data in Foxtrot](https://github.com/flipkart-incubator/foxtrot/wiki/Using-the-data-in-Foxtrot) to understand how to access your data.
+- See [Using the data in Foxtrot](Using-the-data-in-Foxtrot) to understand how to access your data.
