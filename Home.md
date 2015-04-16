@@ -1,12 +1,12 @@
 Foxtrot is a multi-tiered database optimized for storing, querying and analyzing real time events. It uses HBase as it's primary data-source and uses Elasticsearch to help querying and analyzing the data. Foxtrot uses a distributed caching layer with time-dependent mutating hash keys to optimize data access by visualization widgets on consoles. The system provides a configurable widget based console builder that can be used to build, save and share consoles for use across teams.
 
-![Foxtrot Console](https://github.com/flipkart-incubator/foxtrot/wiki/images/Foxtrot-monitoring.png)
+![Foxtrot Console](images/Foxtrot-monitoring.png)
 
 ##Basic constructs
 Foxtrot is based on the following very simple constructs.
 
 ###Table
-A table is a container used to logically namespace data coming in from multiple application domains. It maps to simple table constructs in traditional database systems. Tables can be managed using the [Table management APIs](https://github.com/flipkart-incubator/foxtrot/wiki/Table-management-APIs).
+A table is a container used to logically namespace data coming in from multiple application domains. It maps to simple table constructs in traditional database systems. Tables can be managed using the [Table management APIs](Table-management-APIs).
 
 ###Document
 A document is the basic construct to represent an event in foxtrot. Every document consists of three fields:

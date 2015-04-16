@@ -4,7 +4,7 @@ Foxtrot is a multi-tiered database optimized for storing, querying and analyzing
 Foxtrot is based on the following very simple constructs.
 
 ###Table
-A table is a container used to logically namespace data coming in from multiple application domains. It maps to simple table constructs in traditional database systems. Tables can be managed using the [Table management APIs](https://github.com/flipkart-incubator/foxtrot/wiki/Table-management-APIs).
+A table is a container used to logically namespace data coming in from multiple application domains. It maps to simple table constructs in traditional database systems. Tables can be managed using the [Table management APIs](Table-management-APIs).
 
 ###Document
 A document is the basic construct to represent an event in foxtrot. Every document consists of three fields:
