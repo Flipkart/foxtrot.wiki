@@ -2,7 +2,7 @@ We assume that you have working HBase and elasticsearch clusters.
 
 - Clone the code from github
 ```shell
-    git clone git@github.com:flipkart-incubator/foxtrot.git
+    git clone git@github.com:Flipkart/foxtrot.git
 ```
 - Build and using maven3
 ```shell
