@@ -11,7 +11,7 @@ We assume that you have working HBase and elasticsearch clusters.
 
 **Note:** This takes a long time to build due to large number of test-cases. To skip tests (not-recommended) add the "-DskipTests" flag to the above command.
 
-- Configuration file is present in _config_ directory. Edit it to fit your needs. Refer [link](../../blob/master/config/local.yml) for sample configuration.
+- Configuration file is present in _config_ directory. Edit it to fit your needs. Refer [link](https://github.com/Flipkart/foxtrot/blob/master/config/local.yml) for sample configuration.
 
 
 - Initialize the meta tables and the mapping templates in elasticsearch and create common table in hbase
