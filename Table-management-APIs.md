@@ -14,12 +14,14 @@ To create a table, create table API needs to be used.
 ***Parameters:***
 * ***table***  - table_name (Required) - Name of the table
 * ***ttl***    - Number of days for which table data will be kept (Required) (in range [1-90])
+* ***segregatedBackend*** - Whether data in Datastore backend (HBase) will be written to different HBase table for this particular foxtrot table
 
 ###Request
 ```json
 {
     "name": "test",
-    "ttl": 7
+    "ttl": 7,
+    "segregatedBackend" : true
 }
 ```
 ##Get table info
