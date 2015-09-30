@@ -165,7 +165,7 @@ Example:
   * _Why don't we have max(), min() etc?_ The stats() and statstrend() functions serve the same purpose and give much more information.
   * _Do we support subquery?_ No.
   * _Do we support joins?_ Foxtrot queries run on a single table, so having join makes no sense.
-  * Query returning error?_ If your table has '-'  or any special character try enclosing in ``. Eg : select count(*) from `my-table` limit 10
+  * Query returning error?_ If your table has '-'  or any special character try enclosing table name with in \` character Eg : select count(*) from \`my-table\` 
   
         
     
