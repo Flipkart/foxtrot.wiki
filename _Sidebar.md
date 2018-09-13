@@ -14,6 +14,6 @@
         * [Trends over stats](Event-Stats-Trends)
         * [Count](Event-Counts)
     * [Filters Available](Filters)
-    * [Management API's] (Management-APIs)
-    * [Event Fetch API's] (Event-Get-APIs)
+    * [Management API's](Management-APIs)
+    * [Event Fetch API's](Event-Get-APIs)
 * [Foxtrot Query Language](Foxtrot-Query-Language)
