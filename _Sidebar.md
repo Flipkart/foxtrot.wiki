@@ -16,4 +16,5 @@
     * [Filters Available](Filters)
     * [Management API's](Management-APIs)
     * [Event Fetch API's](Event-Get-APIs)
+    * [Event Count API's](Event-Count)
 * [Foxtrot Query Language](Foxtrot-Query-Language)
