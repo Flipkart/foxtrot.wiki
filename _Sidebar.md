@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Introduction](Introduction)
-* [Architecture] (Architecture)
+* [Architecture](Architecture)
 * [Getting started](Getting-Started)
 * [Using data in foxtrot](Using-the-data-in-Foxtrot)
 * [[APIs]]
