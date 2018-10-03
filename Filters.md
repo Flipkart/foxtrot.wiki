@@ -73,11 +73,18 @@ Following filters are currently provided.
         "value" : <substring to look for>
     }
 
-**Exists** : This filter is used for checking whether a filed exists or not. Filter structure -
+**Exists** : This filter is used for checking whether a field exists or not. Filter structure -
 
     {
         "field" : <field_name>,
         "operator" : "exists"
+    }
+
+**Missing** : This filter is used for checking whether a field is missing or not. Filter structure -
+
+    {
+        "field" : <field_name>,
+        "operator" : "missing"
     }
 
 **In** : This filter is applicable for all datatypes. Filter structure -
