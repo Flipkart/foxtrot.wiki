@@ -15,6 +15,7 @@ To create a console, create console API is used
 **_Parameters_**:
 
 _**name**_ (Required) - Name of the console
+
 _**sections**_ - list of console sections
 
 ### **Request**
