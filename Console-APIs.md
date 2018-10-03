@@ -1,6 +1,7 @@
 Console APIs are used to create, update and delete consoles.
 
 ## Creating a console
+
 To create a console, create console API is used
 
 _Endpoint:_ /foxtrot/v2/consoles
@@ -61,3 +62,28 @@ sections - list of console sections
   ]
 }
 ```
+
+## Getting all consoles
+
+To get all console, getAll API is used
+
+_Endpoint:_ /foxtrot/v2/consoles
+
+_HTTP Method_: GET
+
+_Content-type_ application/json
+
+_Returns_: HTTP 200/OK
+
+
+## Getting console using id
+
+To get a console using id, get API is used
+
+_Endpoint:_ /foxtrot/v2/consoles/{id}
+
+_HTTP Method_: GET
+
+_Content-type_ application/json
+
+_Returns_: HTTP 200/OK
