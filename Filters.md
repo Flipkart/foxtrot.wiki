@@ -80,6 +80,22 @@ Following filters are currently provided.
         "operator" : "exists"
     }
 
+**In** : This filter is applicable for all datatypes. Filter structure -
+
+    {
+        "field" : <field_name>,
+        "operator" : "in",
+        "values" : <list of values>
+    }
+
+**Not In** : This filter is applicable for all datatypes. Filter structure -
+
+    {
+        "field" : <field_name>,
+        "operator" : "not_in",
+        "values" : <list of values>
+    }
+
 **Last** : This filter is applicable for date datatype. Filter structure -
 
     {
