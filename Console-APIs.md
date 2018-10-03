@@ -64,6 +64,7 @@ _**sections**_ - list of console sections
 }
 ```
 
+
 ## Getting all consoles
 
 To get all console, getAll API is used
@@ -76,7 +77,9 @@ To get all console, getAll API is used
 
 **_Returns_**: HTTP 200/OK
 
-### **Response**: Returns a list of console objects
+### **Response**: 
+Returns a list of console objects
+
 
 
 ## Getting console using id
@@ -91,7 +94,9 @@ _Content-type_ application/json
 
 _Returns_: HTTP 200/OK
 
-### Response : Returns the console object
+### Response : 
+Returns the console object
+
 
 ## Delete a console
 
