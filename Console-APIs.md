@@ -75,6 +75,8 @@ _Content-type_ application/json
 
 _Returns_: HTTP 200/OK
 
+### Response: Returns a list of console objects
+
 
 ## Getting console using id
 
@@ -87,3 +89,20 @@ _HTTP Method_: GET
 _Content-type_ application/json
 
 _Returns_: HTTP 200/OK
+
+### Response : Returns the console object
+
+## Delete a console
+
+To delete a console using id, delete API is used
+
+_Endpoint:_ /foxtrot/v2/consoles/{id}
+
+_HTTP Method_: DELETE
+
+_Content-type_ application/json
+
+_Returns_: HTTP 200/OK
+
+
+
