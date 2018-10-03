@@ -5,13 +5,13 @@ To create a console, create console API is used
 
 _Endpoint:_ /foxtrot/v2/consoles
 
-HTTP Method: POST
+_HTTP Method_: POST
 
-Content-type application/json
+_Content-type_ application/json
 
-Returns: HTTP 201/Created on success
+_Returns_: HTTP 201/Created on success
 
-Parameters:
+_Parameters_:
 
 table - name (Required) - Name of the console
 sections - list of console sections
