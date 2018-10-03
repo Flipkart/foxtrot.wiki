@@ -73,6 +73,13 @@ Following filters are currently provided.
         "value" : <substring to look for>
     }
 
+**Exists** : This filter is used for checking whether a filed exists or not. Filter structure -
+
+    {
+        "field" : <field_name>,
+        "operator" : "exists"
+    }
+
 **Last** : This filter is applicable for date datatype. Filter structure -
 
     {
