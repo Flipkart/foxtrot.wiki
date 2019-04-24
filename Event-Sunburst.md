@@ -8,7 +8,8 @@ nesting - Array of fields - Each field defines one level in grouping
 The following example shows a group by query that shows distribution of all app load events across OS types and version breakup therein.
 
 Sample Request
-```{
+```
+{
     "opcode": "group",
     "table": "test",
     "filters": [
@@ -22,10 +23,12 @@ Sample Request
         "os",
         "version"
     ]
-}```
+}
+```
 
 Sample Response
-```{
+```
+{
     "opcode": "group",
     "result": {
         "android": {
@@ -38,4 +41,5 @@ Sample Response
             "7": 23383773637
         }
     }
-}```
+}
+```
