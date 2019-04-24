@@ -8,6 +8,7 @@
     * [Analytics API's](Analytics-API)
         * [Query](Querying-events)
         * [Aggregations](Event-Aggregation)
+        * [Multi Level Aggregations](Event-Sunburst)
         * [Histogram](Event-Histogram)
         * [Data trends](Event-Trends)
         * [Numerical stats](Event-Stats)
