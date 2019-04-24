@@ -1,7 +1,7 @@
 The _query_ analytics is used to filter and search for events. The request supports pagination.
 
 #### Parameters
-* **opcode** - histogram (Required) - Operation code for this analytics
+* **opcode** - query (Required) - Operation code for this analytics
 * **table**  - table_name (Required) - Table on which analytics will be run
 * **filters** - Array of [[filters|Filters]] (Optional) (default - no filters)
 * **sort** - Field on which output will be sorted (Optional) (default: _timestamp, order - descending)
