@@ -13,6 +13,7 @@
         * [Numerical stats](Event-Stats)
         * [Trends over stats](Event-Stats-Trends)
         * [Count](Event-Counts)
+        * [Multi Query](Event-Multi-Query)
     * [Filters Available](Filters)
     * [Management API's](Management-APIs)
     * [Event Fetch API's](Event-Get-APIs)
