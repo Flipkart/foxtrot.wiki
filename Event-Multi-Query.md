@@ -5,7 +5,7 @@ The multi_query_ analytics is used to filter and search for events. The request 
 * **requests** - Map of requests (Required). Key would be used as an identifier in response and value would be any other foxtrot request
 
 #### Sample Request (With Filter)
-The following will execute two queries within one request for two different time periods
+The following will execute two queries within one request
 ```json
 {
   "opcode": "multi_query",
@@ -25,18 +25,19 @@ The following will execute two queries within one request for two different time
       "period": "minutes"
     },
     "Key2": {
-      "opcode": "trend",
-      "table": "test-app",
+      "opcode": "group",
+      "table": "test",
       "filters": [
         {
-          "field": "_timestamp",
-          "operator": "last",
-          "duration": "15minutes",
-          "currentTime": 1556086511377
+          "field": "event",
+          "operator": "equals",
+          "value": "APP_LOAD"
         }
       ],
-      "field": "eventType",
-      "period": "minutes"
+      "nesting": [
+        "os",
+        "version"
+      ]
     }
   }
 }
@@ -59,74 +60,17 @@ The following will execute two queries within one request for two different time
       }
     },
     "Key2": {
-      "opcode": "trend",
-      "trends": {
-        "E3": [
-          {
-            "period": 1556085600000,
-            "count": 196
-          },
-          {
-            "period": 1556085660000,
-            "count": 232
-          },
-          {
-            "period": 1556085720000,
-            "count": 253
-          },
-          {
-            "period": 1556085780000,
-            "count": 181
-          },
-          {
-            "period": 1556085840000,
-            "count": 256
-          },
-          {
-            "period": 1556085900000,
-            "count": 249
-          },
-          {
-            "period": 1556085960000,
-            "count": 244
-          },
-          {
-            "period": 1556086020000,
-            "count": 222
-          },
-          {
-            "period": 1556086080000,
-            "count": 223
-          },
-          {
-            "period": 1556086140000,
-            "count": 243
-          },
-          {
-            "period": 1556086200000,
-            "count": 231
-          },
-          {
-            "period": 1556086260000,
-            "count": 216
-          },
-          {
-            "period": 1556086320000,
-            "count": 232
-          },
-          {
-            "period": 1556086380000,
-            "count": 200
-          },
-          {
-            "period": 1556086440000,
-            "count": 256
-          },
-          {
-            "period": 1556086500000,
-            "count": 52
-          }
-        ]
+      "opcode": "group",
+      "result": {
+        "android": {
+          "3.2": 2019,
+          "4.3": 299430,
+          "4.4": 100000032023
+        },
+        "ios": {
+          "6": 12281,
+          "7": 23383773637
+        }
       }
     }
   }
