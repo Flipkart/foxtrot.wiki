@@ -14,6 +14,7 @@
         * [Trends over stats](Event-Stats-Trends)
         * [Count](Event-Counts)
         * [Multi Query](Event-Multi-Query)
+        * [Multi Time Query](Event-Multi-Time-Query)
     * [Filters Available](Filters)
     * [Management API's](Management-APIs)
     * [Event Fetch API's](Event-Get-APIs)
