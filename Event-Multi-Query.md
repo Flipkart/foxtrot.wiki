@@ -3,11 +3,6 @@ The multi_query_ analytics is used to filter and search for events. The request 
 #### Parameters
 * **opcode** - multi_query (Required) - Operation code for this analytics
 * **requests** - Map of requests (Required). Key would be used as an identifier in response and value would be any other foxtrot request
-* **table**  - table_name (Required) - Table on which analytics will be run
-* **filters** - Array of [[filters|Filters]] (Optional) (default - no filters)
-* **sort** - Field on which output will be sorted (Optional) (default: _timestamp, order - descending)
-* **from** - Starting record number (default: 0)
-* **to** - Number of records to fetch (default: 10)
 
 #### Sample Request (With Filter)
 The following will execute two queries within one request for two different time periods
